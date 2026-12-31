@@ -1,0 +1,5 @@
+select = ["ALL"]
+
+[extend-per-file-ignores]
+"src/dumps.zig" = ["TS005"]
+"src/objects.zig" = ["TS005", "TS019", "TS051"]
